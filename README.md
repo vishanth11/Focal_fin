@@ -1,5 +1,9 @@
 # FOCAL — Blockchain-Backed Trust Platform for Student Job Safety
 
+## Healthcare policy benchmarking pilot
+
+The healthcare policy module is integrated into this FOCAL repository. See the [verified completion report](ACADX_FINAL_COMPLETION_REPORT.md) for completed and outstanding requirements and the [real-source demo guide](HEALTHCARE_DEMO.md) for isolated MongoDB setup, ingestion, API checks, and the admin UI walkthrough. The [12-policy annotation export](HEALTHCARE_ANNOTATION_QUEUE.json) is pending human review; extraction metrics are unavailable until labels are approved.
+
 FOCAL verifies companies and issues soulbound (non-transferable) NFT badges on the Polygon Amoy testnet, so students can check whether a job opportunity is genuine before applying. An ML microservice analyzes job postings, URLs, and emails for scam patterns, and the backend ties everything together: company verification, on-chain badge minting, opportunity checks, and scam reports.
 
 ---

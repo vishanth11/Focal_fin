@@ -8,6 +8,9 @@ const reportRoutes = require('./routes/reportRoutes');
 const checkRoutes = require('./routes/checkRoutes');
 const connectionRoutes = require('./routes/connectionRoutes');
 const studentRoutes = require('./routes/studentRoutes');
+const healthcarePolicyRoutes = require('./routes/healthcarePolicyRoutes');
+const healthcareIntelligenceRoutes = require('./routes/healthcareIntelligenceRoutes');
+const healthcareDashboardRoutes = require('./routes/healthcareDashboardRoutes');
 const env = require('./config/env');
 const { errorHandler, notFound } = require('./middleware/errorHandler');
 
@@ -90,6 +93,9 @@ app.use('/api/connections', connectionRoutes);
 // ahead of notFound/errorHandler below — nothing registered after those two
 // can ever be reached.
 app.use('/api/students', studentRoutes);
+app.use('/api/healthcare-policies', healthcarePolicyRoutes);
+app.use('/api/healthcare-intelligence', healthcareIntelligenceRoutes);
+app.use('/api/healthcare-dashboard', healthcareDashboardRoutes);
 
 app.use(notFound);
 app.use(errorHandler);

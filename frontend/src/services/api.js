@@ -20,6 +20,19 @@ const api = axios.create({
   },
   timeout: 12000
 });
+export const healthcarePoliciesApi = {
+  get: (path) => api.get(`/healthcare-policies${path}`),
+  post: (path, body = {}) => api.post(`/healthcare-policies${path}`, body),
+  patch: (path, body) => api.patch(`/healthcare-policies${path}`, body)
+};
+export const healthcareIntelligenceApi = {
+  get: path => api.get(`/healthcare-intelligence${path}`),
+  post: (path, body = {}) => api.post(`/healthcare-intelligence${path}`, body)
+};
+export const healthcareDashboardApi = {
+  get: path => api.get(`/healthcare-dashboard${path}`),
+  post: (path, body = {}) => api.post(`/healthcare-dashboard${path}`, body)
+};
 
 // Attach the right JWT (if present) to every request.
 // Student endpoints carry the student token; every other request keeps the

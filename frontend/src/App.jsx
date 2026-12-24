@@ -22,6 +22,9 @@ import NotFoundPage from './pages/NotFoundPage';
 import StudentLoginPage from './pages/StudentLoginPage';
 import StudentRegisterPage from './pages/StudentRegisterPage';
 import StudentAccountPage from './pages/StudentAccountPage';
+import HealthcarePoliciesPage from './pages/HealthcarePoliciesPage';
+import HealthcareIntelligencePage from './pages/HealthcareIntelligencePage';
+import HealthcareDashboardPage from './pages/HealthcareDashboardPage';
 
 // Scroll to top component on route changes
 function ScrollToTop() {
@@ -61,6 +64,9 @@ export default function App() {
               <Route path="/connections" element={<ConnectionsPage />} />
               <Route path="/admin/login" element={<AdminLoginPage />} />
               <Route path="/admin" element={<AdminDashboard />} />
+              <Route path="/admin/healthcare-policies" element={<HealthcarePoliciesPage />} />
+              <Route path="/admin/healthcare-intelligence" element={<HealthcareIntelligencePage />} />
+              <Route path="/admin/healthcare-dashboard" element={<HealthcareDashboardPage />} />
               {/* Optional student account. Public routes above stay ungated. */}
               <Route path="/student/login" element={<StudentLoginPage />} />
               <Route path="/student/register" element={<StudentRegisterPage />} />

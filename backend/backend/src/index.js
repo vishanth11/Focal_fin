@@ -4,11 +4,13 @@ const connectDB = require('./config/db');
 const { initializeContract } = require('./services/blockchainService');
 const { checkMLHealth } = require('./services/scamDetectionService');
 const logger = require('./utils/logger');
+const { startWorker, stopWorker } = require('./services/healthcareWorker');
 
 let server;
 
 async function start() {
   await connectDB();
+  await startWorker();
 
   try {
     await initializeContract();
@@ -29,6 +31,7 @@ async function start() {
 }
 
 function shutdown(signal) {
+  stopWorker();
   logger.info(`${signal} received, shutting down`);
   if (server) {
     server.close(() => process.exit(0));

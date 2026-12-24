@@ -91,6 +91,15 @@ export default function Navbar() {
             })}
 
             {isAdmin && (
+              <Link to="/admin/healthcare-dashboard" className="text-xs font-mono tracking-widest text-textDark px-2.5 py-1 border border-textDark/40 rounded">HEALTHCARE</Link>
+            )}
+            {isAdmin && (
+              <Link to="/admin/healthcare-policies" className="text-xs font-mono tracking-widest text-textDark px-2.5 py-1 border border-textDark/40 rounded">POLICIES</Link>
+            )}
+            {isAdmin && (
+              <Link to="/admin/healthcare-intelligence" className="text-xs font-mono tracking-widest text-textDark px-2.5 py-1 border border-textDark/40 rounded">INTELLIGENCE</Link>
+            )}
+            {isAdmin && (
               <Link
                 to="/admin"
                 className="text-xs font-mono tracking-widest text-textDark hover:underline px-2.5 py-1 border border-textDark/40 rounded bg-neon-green/20 font-bold"

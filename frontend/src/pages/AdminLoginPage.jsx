@@ -5,8 +5,8 @@ import { adminLogin } from '../services/api';
 import { useApp } from '../context/AppContext';
 
 export default function AdminLoginPage() {
-  const [email, setEmail] = useState('admin@focal.network');
-  const [password, setPassword] = useState('admin123');
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
   const { setIsAdmin, showToast } = useApp();
@@ -41,9 +41,8 @@ export default function AdminLoginPage() {
         </div>
 
         <div className="p-3 bg-pitch border border-borderDark text-[11px] text-textMuted font-bold space-y-1">
-          <div className="text-textDark font-extrabold">HACKATHON DEMO CREDENTIALS:</div>
-          <div>Email: <span className="text-textDark font-mono">admin@focal.network</span></div>
-          <div>Password: <span className="text-textDark font-mono">admin123</span></div>
+          <div className="text-textDark font-extrabold">ADMIN ACCESS</div>
+          <div>Use the administrator credentials configured for this environment.</div>
         </div>
 
         <form onSubmit={handleLogin} className="space-y-4">
